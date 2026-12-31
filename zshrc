@@ -23,7 +23,8 @@ fi
 #--- Download ggloader if not exists
 if [[ ! -f ~/.cache/ggl/ggloader.zsh ]]; then
   mkdir -p ~/.cache/ggl
-  curl -L https://raw.githubusercontent.com/Gigitsu/ggloader/main/ggloader.zsh > ~/.cache/ggl/ggloader.zsh
+  curl -fL https://raw.githubusercontent.com/Gigitsu/ggloader/main/ggloader.zsh -o ~/.cache/ggl/ggloader.zsh.tmp &&
+    mv ~/.cache/ggl/ggloader.zsh.tmp ~/.cache/ggl/ggloader.zsh
 fi
 
 source ~/.cache/ggl/ggloader.zsh
