@@ -34,6 +34,7 @@ source ~/.cache/ggl/ggloader.zsh
 ###############
 
 ggl bundle 'gigitsu/ggsh/environment' # load this before every other modules
+ggl bundle 'gigitsu/ggsh/compdef-queue' # load this before every module that calls compdef
 
 ggl bundle 'gigitsu/ggsh/asdf'
 ggl bundle 'gigitsu/ggsh/bat'
@@ -52,6 +53,9 @@ ggl bundle 'gigitsu/ggsh/zoxide'
 ggl bundle 'zsh-users/zsh-completions'
 
 ggl bundle 'gigitsu/ggsh/completion' # this needs to be run after all bundles that offer completions
+
+ggl bundle 'aloxaf/fzf-tab'
+ggl bundle 'gigitsu/ggsh/fzf-tab'
 
 ggl bundle 'zsh-users/zsh-syntax-highlighting'
 ggl bundle 'zsh-users/zsh-history-substring-search'
